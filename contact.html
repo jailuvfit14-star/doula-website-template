@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Soft Womb Doula Care - Book a free consultation or send an inquiry about doula services.">
+  <title>Contact - Soft Womb Doula Care</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+  <!-- ========================================
+       HEADER & NAVIGATION
+       ======================================== -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">Soft Womb Doula Care</a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Mobile hamburger button -->
+        <button class="hamburger" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================================
+       MAIN CONTENT
+       ======================================== -->
+  <main id="main-content">
+
+    <!-- INTRO SECTION -->
+    <section class="section section--light">
+      <div class="container">
+        <h1 class="text-center">Let's Connect</h1>
+        <p class="text-center" style="max-width: 700px; margin: 0 auto; color: var(--color-text-light); font-size: 1.1rem;">
+          Reaching out is a brave first step. Whether you're curious, ready to book,
+          or just want to ask a few questions, I'm here. Fill out the form below,
+          and I'll respond within 48 hours. There's no pressure—just an invitation
+          to explore what support could look like for you.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="section" id="inquiry">
+      <div class="container">
+        <div class="two-column">
+          <!-- CONTACT FORM -->
+          <div>
+            <h2 class="mb-md">Send an Inquiry</h2>
+
+            <!-- Success Message (hidden by default) -->
+            <div id="success-message" class="success-message">
+              <h3 style="margin-bottom: 0.5rem;">✨ Thank you for reaching out!</h3>
+              <p style="margin-bottom: 0;">
+                I've received your inquiry and will respond within 48 hours.
+                I'm looking forward to connecting with you!
+              </p>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contact-form">
+              <!-- Name -->
+              <div class="form-group">
+                <label for="name">Your Name <span style="color: #E07A5F;">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="What should I call you?"
+                  required
+                >
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email">Email Address <span style="color: #E07A5F;">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="your.email@example.com"
+                  required
+                >
+              </div>
+
+              <!-- Phone -->
+              <div class="form-group">
+                <label for="phone">Phone Number <small>(optional)</small></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="(555) 123-4567"
+                >
+              </div>
+
+              <!-- Due Date / Baby's Age -->
+              <div class="form-group">
+                <label for="timeline">Due Date or Baby's Age <small>(optional)</small></label>
+                <input
+                  type="text"
+                  id="timeline"
+                  name="timeline"
+                  placeholder="e.g., Due June 2025, Baby is 2 weeks old, etc."
+                >
+              </div>
+
+              <!-- Location -->
+              <div class="form-group">
+                <label for="location">Your Location <small>(optional)</small></label>
+                <input
+                  type="text"
+                  id="location"
+                  name="location"
+                  placeholder="City or region"
+                >
+              </div>
+
+              <!-- Preferred Support Type -->
+              <div class="form-group">
+                <label for="support">What support are you seeking? <span style="color: #E07A5F;">*</span></label>
+                <select id="support" name="support" required>
+                  <option value="">-- Please select --</option>
+                  <option value="roots">Roots Package (Prenatal)</option>
+                  <option value="bloom">Bloom Package (Birth Support)</option>
+                  <option value="nest">Nest Package (Postpartum)</option>
+                  <option value="custom">Custom Package</option>
+                  <option value="virtual">Virtual Support</option>
+                  <option value="not-sure">Not Sure Yet</option>
+                </select>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="message">Tell me about your journey <span style="color: #E07A5F;">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  placeholder="Share what's on your heart... What are you hoping for? What questions do you have? What feels important for me to know?"
+                  required
+                ></textarea>
+                <small>This helps me understand how best to support you.</small>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Send My Inquiry
+              </button>
+
+              <p style="margin-top: var(--spacing-sm); font-size: 0.875rem; color: var(--color-text-light); text-align: center;">
+                <span style="color: #E07A5F;">*</span> Required fields
+              </p>
+            </form>
+          </div>
+
+          <!-- SUPPORT INFO SIDEBAR -->
+          <div>
+            <div class="card" style="position: sticky; top: calc(var(--spacing-lg) + 60px);">
+              <h3>How I Work</h3>
+
+              <div style="margin-bottom: var(--spacing-md);">
+                <h4 style="font-size: 1rem; margin-bottom: 0.5rem; color: var(--color-primary);">
+                  📍 Service Area
+                </h4>
+                <p style="color: var(--color-text-light); margin-bottom: 0;">
+                  Primarily serving the Greater Bay Area (Oakland, Berkeley, San Francisco).
+                  Virtual support available nationwide.
+                </p>
+              </div>
+
+              <div style="margin-bottom: var(--spacing-md);">
+                <h4 style="font-size: 1rem; margin-bottom: 0.5rem; color: var(--color-primary);">
+                  🕐 Response Time
+                </h4>
+                <p style="color: var(--color-text-light); margin-bottom: 0;">
+                  I respond to all inquiries within 48 hours (often sooner).
+                  If you're in active labor and need support, call my birth line.
+                </p>
+              </div>
+
+              <div style="margin-bottom: var(--spacing-md);">
+                <h4 style="font-size: 1rem; margin-bottom: 0.5rem; color: var(--color-primary);">
+                  💻 Virtual Availability
+                </h4>
+                <p style="color: var(--color-text-light); margin-bottom: 0;">
+                  Yes! I offer full virtual doula support for families outside my
+                  service area or who prefer remote care.
+                </p>
+              </div>
+
+              <div style="margin-bottom: var(--spacing-md);">
+                <h4 style="font-size: 1rem; margin-bottom: 0.5rem; color: var(--color-primary);">
+                  🗓️ Booking Timeline
+                </h4>
+                <p style="color: var(--color-text-light); margin-bottom: 0;">
+                  I typically take 3–5 clients per month. I recommend booking
+                  in your second trimester, but reach out anytime—I'll do my
+                  best to accommodate you.
+                </p>
+              </div>
+
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.5rem; color: var(--color-primary);">
+                  💬 Prefer to Email?
+                </h4>
+                <p style="color: var(--color-text-light); margin-bottom: 0.5rem;">
+                  You can also reach me directly at:
+                </p>
+                <a href="mailto:hello@softwombdoulacare.com" style="color: var(--color-primary); font-weight: 600;">
+                  hello@softwombdoulacare.com
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALTERNATIVE CONTACT SECTION -->
+    <section class="section section--soft">
+      <div class="container text-center">
+        <h2 class="mb-md">Not ready to fill out a form?</h2>
+        <p style="max-width: 600px; margin: 0 auto var(--spacing-md); color: var(--color-text-light);">
+          That's completely okay. You can send me a direct email or explore my services
+          more before reaching out. There's no rush—I'm here when you're ready.
+        </p>
+        <div class="flex-center" style="gap: var(--spacing-sm); flex-wrap: wrap;">
+          <a href="mailto:hello@softwombdoulacare.com" class="btn btn-outline">Email Me Instead</a>
+          <a href="services.html" class="btn btn-outline">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
+  <footer>
+    <div class="footer-content">
+      <nav>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-text">
+        &copy; 2025 Soft Womb Doula Care. All rights reserved.
+        Serving families with love, reverence, and care.
+      </p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="scripts/main.js"></script>
+</body>
+</html>
